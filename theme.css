@@ -1,0 +1,19 @@
+:root{--bg:#02070d;--panel:#07182a;--line:#1a5f86;--blue:#4fd6ff;--muted:#86afc4;--green:#5cf2b0}
+body{background:linear-gradient(#4fd6ff0d 1px,transparent 1px) 0 0/100% 28px,linear-gradient(90deg,#4fd6ff0d 1px,transparent 1px) 0 0/28px 100%,radial-gradient(ellipse at 50% 0,#0c3457,#02070d 60%) fixed,#02070d;font-family:"Avenir Next",-apple-system,sans-serif}
+header{background:#02070df2;border-bottom:1px solid var(--blue);box-shadow:0 0 18px #4fd6ff55}
+.logo{border-radius:50%;border:2px dashed var(--blue);background:radial-gradient(#4fd6ff55,transparent 65%);animation:spin 14s linear infinite}
+.brand,h1{font-family:"DIN Condensed","DIN Alternate","Avenir Next Condensed",sans-serif}
+.brand{font-size:24px;letter-spacing:5px;text-shadow:0 0 12px var(--blue)}h1{font-size:34px;letter-spacing:1px}
+.eyebrow,.sub{display:none}
+.panel{border:0;border-radius:0;background:linear-gradient(var(--blue),var(--blue)) 0 0/22px 2px,linear-gradient(var(--blue),var(--blue)) 0 0/2px 22px,linear-gradient(var(--blue),var(--blue)) 100% 100%/22px 2px,linear-gradient(var(--blue),var(--blue)) 100% 100%/2px 22px,#07182ad9;background-repeat:no-repeat;box-shadow:inset 0 0 30px #4fd6ff12}
+.ptitle{font:700 17px "DIN Condensed","DIN Alternate",sans-serif;letter-spacing:1px;text-shadow:0 0 8px #4fd6ff88}
+button,.smallbtn,input,select,textarea,.action,.gridmap{border-radius:3px}
+button:active{filter:brightness(1.6)}
+.map-toolbar button,.smallbtn{min-height:36px;box-shadow:inset 0 -2px #4fd6ff66;font-size:11px}
+.orb{width:74px;height:74px;border:1px solid var(--blue);background:repeating-radial-gradient(#0000 0 9px,#4fd6ff44 10px),conic-gradient(#4fd6ff99,#0000 30%);animation:spin 5s linear infinite;color:transparent}
+.gridmap{border-color:var(--blue);box-shadow:0 0 22px #4fd6ff44}
+nav{grid-template-columns:repeat(5,1fr);border-top:1px solid var(--blue);background:#02070df5}
+nav button.active{background:#0b3552;box-shadow:inset 0 2px var(--blue)}
+select{background:#061522;color:#fff;border:1px solid #1b4c66;padding:10px;font-size:16px;max-width:100%}
+.big{font:700 42px "DIN Alternate",sans-serif;text-align:center;color:var(--blue);padding:8px}
+@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.logo,.orb{animation:none}}
